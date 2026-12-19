@@ -1,8 +1,11 @@
-# AGAIN (v1.0)
+# AGAIN (v2.0)
 
 A one-finger arcade game by Vasilis Nikolaou. Your past is the obstacle.
 
-## Πώς το ανεβάζεις στο GitHub (μία φορά)
+## Αν το έχεις ήδη ανεβάσει (v1.0)
+Add file → Upload files → σύρε όλα τα αρχεία → Commit changes. Κλείσε και άνοιξε την εφαρμογή μία–δύο φορές, μέχρι να γράφει v2.0 κάτω στο μενού.
+
+## Πώς το ανεβάζεις στο GitHub (πρώτη φορά)
 
 1. Στο GitHub πάτα **+** (πάνω δεξιά) → **New repository**.
 2. Στο **Repository name** γράψε ακριβώς: `again` (με μικρά). Άφησέ το **Public** και πάτα **Create repository**.
